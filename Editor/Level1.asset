@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ce626d162828cf4bb1d9bb1638bc002, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: 
+  levelName: "\u7B2C\u4E00\u5173"
+  level1Zombies:
+  - {fileID: 1722365675812187409, guid: 984d53664575ef44396e4bbeed8eefff, type: 3}
+  level2Zombies:
+  - {fileID: 3884166325113368355, guid: 9d433bd6eb8fc2f458a06dbd6eeea750, type: 3}
+  - {fileID: 5595555157276378438, guid: d3aa9ad6c92d1d145a9e5c5fcfd062b1, type: 3}
+  level3Zombies: []
+  level4Zombies:
+  - {fileID: 6806899421542396046, guid: 56de9aa30f697764f89d06f681376898, type: 3}
+  level5Zombies: []
+  startDelay: 30
+  waves:
+  - totalQuality: 3
+    maxLevel: 2
+    isBigWave: 0
+    bigWaveKind: 0
+    spawnIntervalMin: 10
+    spawnIntervalMax: 15
+    delayAfterWave: 0
+  - totalQuality: 4
+    maxLevel: 0
+    isBigWave: 0
+    bigWaveKind: 0
+    spawnIntervalMin: 0
+    spawnIntervalMax: 0
+    delayAfterWave: 0
+  - totalQuality: 6
+    maxLevel: 0
+    isBigWave: 0
+    bigWaveKind: 0
+    spawnIntervalMin: 0
+    spawnIntervalMax: 0
+    delayAfterWave: 0
+  - totalQuality: 10
+    maxLevel: 0
+    isBigWave: 1
+    bigWaveKind: 0
+    spawnIntervalMin: 0
+    spawnIntervalMax: 0
+    delayAfterWave: 0
+  - totalQuality: 6
+    maxLevel: 0
+    isBigWave: 0
+    bigWaveKind: 0
+    spawnIntervalMin: 0
+    spawnIntervalMax: 0
+    delayAfterWave: 0
+  - totalQuality: 8
+    maxLevel: 0
+    isBigWave: 0
+    bigWaveKind: 0
+    spawnIntervalMin: 0
+    spawnIntervalMax: 0
+    delayAfterWave: 0
+  - totalQuality: 8
+    maxLevel: 0
+    isBigWave: 0
+    bigWaveKind: 0
+    spawnIntervalMin: 0
+    spawnIntervalMax: 0
+    delayAfterWave: 0
+  - totalQuality: 12
+    maxLevel: 0
+    isBigWave: 1
+    bigWaveKind: 1
+    spawnIntervalMin: 0
+    spawnIntervalMax: 0
+    delayAfterWave: 0

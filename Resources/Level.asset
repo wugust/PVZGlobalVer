@@ -1,0 +1,3175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7120ef56a6e9f964fb5d2b24c1ba3041, type: 3}
+  m_Name: Level
+  m_EditorClassIdentifier: 
+  levelDataList:
+  - id: 1
+    levelId: 1
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 2
+    envCount: 0
+  - id: 1
+    levelId: 1
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 1
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 1
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,3
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 1
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 1
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 1
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 1
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,3
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,3
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 2
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,3
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 2
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 3
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 4
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 4
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4
+    bornPos: 0
+    bornQuality: 18
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 5
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 5
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 25
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 17
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 6
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 7
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 7
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 7
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 7
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 7
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 7
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 7
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 7
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 7
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 7
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 8
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 8
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 8
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 8
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 8
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 9
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 9
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 9
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 9
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 9
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 9
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 9
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 25
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 9
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 10
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,6
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 21
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 22
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 10
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 23
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 10
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 24
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 10
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 25
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 10
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 26
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 10
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 27
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 10
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6
+    bornPos: 0
+    bornQuality: 35
+    maxLevel: 4
+    envCount: 1
+  - id: 1
+    levelId: 11
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 1
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,7
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,7
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 2
+  - id: 1
+    levelId: 11
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6,7
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 18
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6,7
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 19
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,4,5,6,7
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 11
+    progressId: 20
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 1
+    levelId: 12
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,4,5
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,4,5
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,4,5
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,3,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,4,5
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,4,5
+    bornPos: 0
+    bornQuality: 17
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,4,5
+    bornPos: 0
+    bornQuality: 18
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 12
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,3,4,5
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 17
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 18
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5
+    bornPos: 0
+    bornQuality: 19
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 13
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,8
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,5,8
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,8
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,8
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 14
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,5,8
+    bornPos: 0
+    bornQuality: 13
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 15
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 3
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,8
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,8
+    bornPos: 0
+    bornQuality: 13
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 15
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,8
+    bornPos: 0
+    bornQuality: 25
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 16
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 16
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 16
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 16
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 0
+  - id: 1
+    levelId: 16
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,8
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 17
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 18
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 19
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 21
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8
+    bornPos: 0
+    bornQuality: 22
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 16
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,8
+    bornPos: 0
+    bornQuality: 23
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,9
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,6,9
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,6,9
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,3,5,6,9
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,6,9
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,6,9
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,6,9
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 17
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,3,5,6,9
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,9
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 13
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 17
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 18
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 19
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 18
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,5,6,8,9
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 13
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 17
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 18
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 19
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 18
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 21
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 19
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 22
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 19
+    progressId: 20
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,8,9
+    bornPos: 0
+    bornQuality: 23
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,9
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 11
+    bornPos: 0
+    bornQuality: 2
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 7
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 13
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 15
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 18
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 19
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 4
+    envCount: 3
+  - id: 1
+    levelId: 20
+    progressId: 20
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,8,9,11
+    bornPos: 0
+    bornQuality: 22
+    maxLevel: 4
+    envCount: 3
+  - id: 2
+    levelId: 1
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 2
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 4
+    maxLevel: 3
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 3
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 3
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 6
+    maxLevel: 3
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 3
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 3
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 13
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 14
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 21
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 22
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 23
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 24
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 25
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 26
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 18
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 27
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 19
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 28
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 20
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 29
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 21
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 22
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 31
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 1
+    progressId: 23
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,1,2,3,4,5,6,7
+    bornPos: 0
+    bornQuality: 40
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 1
+    waveTime: 10
+    createTime: 10
+    zombieType: 0
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 2
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,9
+    bornPos: 0
+    bornQuality: 5
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 3
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,5,9
+    bornPos: 0
+    bornQuality: 8
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 4
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 9
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 5
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 10
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 6
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 11
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 7
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 12
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 8
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 13
+    maxLevel: 4
+    envCount: 1,2
+  - id: 2
+    levelId: 2
+    progressId: 9
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 10
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 11
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 12
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 13
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 14
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 16
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 15
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 20
+    maxLevel: 4
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 16
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 21
+    maxLevel: 4
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 17
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 22
+    maxLevel: 4
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 18
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 23
+    maxLevel: 4
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 19
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 24
+    maxLevel: 4
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 20
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10
+    bornPos: 0
+    bornQuality: 25
+    maxLevel: 4
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 21
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 22
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 23
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 24
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 25
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 26
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 8
+    envCount: 1,2,3
+  - id: 2
+    levelId: 2
+    progressId: 27
+    waveTime: 10
+    createTime: 10
+    zombieType: 0,2,3,4,5,6,7,8,9,10,11
+    bornPos: 0
+    bornQuality: 30
+    maxLevel: 8
+    envCount: 1,2,3

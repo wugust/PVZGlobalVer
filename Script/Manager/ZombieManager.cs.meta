@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 5f83d3e0e7642f845a4a29c0090a786f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - zombiePrefab: {fileID: 4927474470218296585, guid: 8c08e459872237d449bbf15019d7e447, type: 3}
+  - DidaoZombiePrefab: {fileID: 3397484209739591156, guid: 6230a9bcdc6649443bbc303bf615ca40, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

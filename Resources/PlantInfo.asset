@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0b6723d77068ec40816052e9ac06632, type: 3}
+  m_Name: PlantInfo
+  m_EditorClassIdentifier: 
+  plantInfoList:
+  - plantId: 0
+    plantName: "\u5411\u65E5\u8475"
+    description: "\u751F\u4EA7\u9633\u5149"
+    cardPrefab: {fileID: 3875535641400446382, guid: dfd57101b384a4749a39d25785b1ee92, type: 3}
+  - plantId: 1
+    plantName: "\u8C4C\u8C46\u5C04\u624B"
+    description: "\u53D1\u5C04\u8C4C\u8C46"
+    cardPrefab: {fileID: 5512521396546426374, guid: 9fab2fa9c0212fa44ae00c1d76ae1906, type: 3}
+  - plantId: 2
+    plantName: "\u5FCD\u51AC"
+    description: "\u5BF9\u7B56\u5730\u9053\u50F5\u5C38"
+    cardPrefab: {fileID: 4453039066043359487, guid: 9437c939005cdb74f809afe0a2a4276c, type: 3}
+  - plantId: 3
+    plantName: "\u575A\u679C"
+    description: "\u8840\u91CF\u5F88\u591A"
+    cardPrefab: {fileID: 6522905088593436312, guid: e1aa0de803e85fb409ccd4fd003092ae, type: 3}
+  - plantId: 4
+    plantName: "\u5C71\u8461\u8404"
+    description: "\u53D1\u5C04\u53EF\u4EE5\u5206\u88C2\u7684\u5B50\u5F39"
+    cardPrefab: {fileID: 7262787994658928082, guid: 6cccebecfe7cb2a439ef9afaca33987a, type: 3}
+  - plantId: 5
+    plantName: "\u69ED\u53F6\u94C1\u7EBF\u83B2"
+    description: "\u963B\u6321\u50F5\u5C38\uFF0C\u6CBB\u7597"
+    cardPrefab: {fileID: 5390052572791481605, guid: 9c84ad3016b05954aa4591d699d06f4a, type: 3}
+  - plantId: 6
+    plantName: "\u82E4\u84DD"
+    description: "\u53EF\u4EE5\u63A7\u5236\u50F5\u5C38"
+    cardPrefab: {fileID: 8158133434832787559, guid: 3b2d09f6a2f2895478598cdc1ef2a939, type: 3}
+  - plantId: 7
+    plantName: "\u7518\u6817"
+    description: "\u653B\u51FB\u8303\u56F4\u5F88\u5927\uFF0C\u53EF\u4EE5\u6253\u51FB\u591A\u4E2A\u50F5\u5C38"
+    cardPrefab: {fileID: 1787039810753689465, guid: d82fc4b7d8e765c4ebb7c77446a08d4f, type: 3}
+  - plantId: 8
+    plantName: "\u91CE\u5927\u8C46"
+    description: "\u53EF\u4EE5\u79CD\u690D\u5728\u5176\u4ED6\u690D\u7269\u811A\u4E0B\uFF0C\u7ED9\u8C46\u7C7B\u690D\u7269\u589E\u4F24"
+    cardPrefab: {fileID: 5661235251984860018, guid: 5243f1af13aad49418d2d384cc23033e, type: 3}
+  - plantId: 9
+    plantName: "\u9632\u98CE\u6797"
+    description: "\u963B\u6B62\u5730\u5757\u6C99\u5316"
+    cardPrefab: {fileID: 1056152403224268059, guid: 4ba7e06b9b9e0d14091874c66fe5cf46, type: 3}
+  - plantId: 10
+    plantName: "\u82D4\u8349"
+    description: "\u53EF\u4EE5\u53D8\u6362\u8FDC\u8FD1\u653B\u51FB\uFF0C\u5F88\u8BB2\u4E49\u6C14"
+    cardPrefab: {fileID: 4905296503100608096, guid: f3a296672d737e140a235e4e1d061ad1, type: 3}
+  - plantId: 11
+    plantName: "\u592A\u884C\u82B1"
+    description: "\u53EF\u4EE5\u53D1\u51FA\u5149\u7EBF\u653B\u51FB\u4E00\u6574\u6392\u50F5\u5C38"
+    cardPrefab: {fileID: 2383606805881156878, guid: dfae2075584a8824098fa8acf434afd7, type: 3}
+  - plantId: 12
+    plantName: "\u67F4\u80E1"
+    description: "\u53EF\u4EE5\u653B\u51FB\u4E5D\u683C\u654C\u4EBA"
+    cardPrefab: {fileID: 6938533234569711548, guid: 229cbaef650fe4b4dab6cac8461dffce, type: 3}
+  - plantId: 13
+    plantName: "\u5C0F\u9EA6"
+    description: "\u4E5D\u683C\u8303\u56F4\u5185\u63D0\u4F9B\u4E30\u6536buff\u52A0\u6210"
+    cardPrefab: {fileID: 5231280800939517882, guid: fb05d34c3cb5f9643a066d3bc1ed0a2c, type: 3}
+  - plantId: 14
+    plantName: "\u5927\u8C46"
+    description: "\u6295\u63B7\u8C46\u7C92"
+    cardPrefab: {fileID: 3809529611724968839, guid: 655e1eb63337d7641ab552d6a34344df, type: 3}
+  - plantId: 15
+    plantName: "\u7261\u4E39"
+    description: "\u7070\u70EC\u690D\u7269\uFF0C\u4E30\u6536\u589E\u76CA\u4E0B\u53EF\u7AD9\u573A"
+    cardPrefab: {fileID: 108140406160035547, guid: 9a566b82ef6d5ef4182be6ab89f2355d, type: 3}
+  - plantId: 16
+    plantName: "\u9A6C\u5148\u84BF"
+    description: "\u5C06\u50F5\u5C38\u51FB\u98DE\u56DE\u53BB"
+    cardPrefab: {fileID: 1967951347637521655, guid: 125fa09477d7b64499896e58f70a4ba6, type: 3}
+  - plantId: 17
+    plantName: "\u6885\u82B1"
+    description: "\u7528\u82B1\u74E3\u653B\u51FB\u50F5\u5C38"
+    cardPrefab: {fileID: 2157664809172490096, guid: 59909d7d429f4ee4296da4d58c8500fa, type: 3}
+  - plantId: 18
+    plantName: "\u5C0F\u7C73"
+    description: "\u6295\u63B7\u7C73\u7C92"
+    cardPrefab: {fileID: 8017201691774259413, guid: d7f34355620cc3e478f9e81c669de2fa, type: 3}
+  - plantId: 19
+    plantName: "\u8471\u592B\u5B50"
+    description: "\u7528\u7B0F\u677F\u8FDC\u7A0B\u653B\u51FB\u50F5\u5C38"
+    cardPrefab: {fileID: 1663936933163457673, guid: 34747b1ac89da024ebf6d6d17a380a81, type: 3}
+  - plantId: 20
+    plantName: "\u8C46\u89D2"
+    description: "\u53EF\u4EE5\u6346\u7ED1\u50F5\u5C38"
+    cardPrefab: {fileID: 8472674095811087821, guid: 0c3dee2038f56244582c5e7047db16f2, type: 3}
+  - plantId: 21
+    plantName: "\u7535\u80FD\u8C4C\u8C46"
+    description: "\u9700\u8981\u79CD\u690D\u5728\u8C4C\u8C46\u5C04\u624B\u4E0A"
+    cardPrefab: {fileID: 8556356192994692274, guid: 2deba6c8e26f7be488458bfae1141ed9, type: 3}
+  - plantId: 22
+    plantName: "\u7D2B\u91D1\u8349"
+    description: "\u4E0D\u5FD8\u5386\u53F2\uFF0C\u73CD\u7231\u548C\u5E73"
+    cardPrefab: {fileID: 5206507201970773448, guid: b99d6441ca122c1479e639209dbe5e50, type: 3}
+  - plantId: 23
+    plantName: "\u6C34\u7A3B"
+    description: "\u56FD\u58EB\u65E0\u53CC"
+    cardPrefab: {fileID: 3692876403519602811, guid: 0873eb629e207244a84b88939766247e, type: 3}
